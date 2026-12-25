@@ -122,6 +122,10 @@
   <project path="system/memory/libion" name="AOSPA/android_system_memory_libion" remote="aospa" /> -->
   <remove-project name="AOSPA/android_system_memory_lmkd" />
   <project path="system/memory/lmkd" name="android_system_memory_lmkd" remote="shadedark" />
+  <remove-project name="platform/system/sepolicy" />
+  <project path="system/sepolicy" name="android_system_sepolicy" remote="shadedark" />
+  <remove-project name="platform/system/zygote" />
+  <project path="system/zygote" name="android_system_zygote" remote="shadedark" />
 
   <!-- Tools (AOSPA)
   <project path="tools/extract-utils" name="AOSPA/android_tools_extract-utils" remote="aospa" /> -->
@@ -132,11 +136,11 @@
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
 <!-- <project path="vendor/aospa/prebuilt" name="android_vendor_aospa_prebuilt" remote="blobs-gitlab" />
-  <project path="vendor/aospa/translations" name="AOSPA/android_vendor_aospa_translations" remote="aospa" />
+  <project path="vendor/aospa/translations" name="AOSPA/android_vendor_aospa_translations" remote="aospa" /> -->
   <remove-project name="android_vendor_google_gms" />
   <project path="vendor/google/gms" name="android_vendor_google_gms" remote="shadedark" revision="calcite" clone-depth="1" />
   <remove-project name="android_vendor_google_pixel" />
-  <project path="vendor/google/pixel" name="android_vendor_google_pixel" remote="shadedark" revision="calcite" clone-depth="1" /> -->
+  <project path="vendor/google/pixel" name="android_vendor_google_pixel" remote="shadedark" revision="calcite" clone-depth="1" />
   <remove-project name="proprietary_vendor_qcom_common" />
   <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="shadedark" revision="calcite" />
 <!-- <project path="vendor/qcom/sdclang" name="proprietary_vendor_qcom_sdclang" remote="blobs" revision="disabled" /> -->
